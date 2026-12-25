@@ -62,6 +62,17 @@ SMODS.Attribute {
        "tag_fam_statics",
        "tag_zero_gala", -- 0 ERROR
        "tag_zero_occult",
+       "tag_abn_gloss", -- Abandonia
+       "tag_abn_pearlescent",
+       "tag_abn_iridescent",
+       "tag_abn_abandon",
+       "tag_abn_sunscourge",
+       "tag_abn_chromatic",
+       "tag_abn_reversal",
+       "tag_abn_bit_rot",
+       "tag_abn_reel",
+       "tag_abn_collodion",
+       "tag_abn_vintage",
     }
 }
 

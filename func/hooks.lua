@@ -24,13 +24,16 @@ function Game:start_run(args)
 	if G.GAME.modifiers.sss_minus_booster_slot_shop then
 		SMODS.change_booster_limit(-G.GAME.modifiers.sss_minus_booster_slot_shop)
 	end
+	if G.GAME.modifiers.sss_priority_deck then
+		-- Pick random rank and set the modifiers value to it
+		-- Do I even need this? Looking at VanRemade's Mail-In Rebate looks like I'd want reset_game_globals
+	end
 	--if G.GAME.modifiers.sss_non_edition_tags_banned_cosmetic then
 		-- Ummm
 		-- Maybe I'll use this if adding a function to banned_tags in the challenge didn't work
 		-- But the code looks like it's running so probably not
 	--end
 end
-
 -- mod contained functions (technically not hooks but uhhh close enough ok)
 
 function SMODS.current_mod.calculate(self, context)

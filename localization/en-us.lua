@@ -25,6 +25,12 @@ return {
                     "All {C:attention}tags{} may appear at {C:attention}any time{}",
                     "Start with an {C:attention}Eternal{} {C:attention, T:j_throwback}Throwback{}"
                 }
+            },
+            b_sss_priority = {
+                name = "Priority Deck",
+                text = {
+                    "A random rank will be {C:attention}drawn first{}"
+                }
             }
         },
         Blind = {
